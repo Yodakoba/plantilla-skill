@@ -1,30 +1,50 @@
-# <Nombre del proyecto>
-
-> **Este proyecto parte de `plantilla-skill`**: trae la cultura de trabajo
-> (`cultura/`) y los skills (`.claude/skills/`), y nada más.
-> **Al partir, preguntarle al cliente si quiere usar esta cultura de trabajo.**
-> Si dice que no, se borran `cultura/`, `.claude/skills/` y esta cabecera.
->
-> **Lo primero**: reemplazar esta cabecera por lo propio del proyecto. Crear su
-> `TRASPASO.md` con la plantilla del skill `traspaso-y-guias`
-> (`.claude/skills/traspaso-y-guias/plantilla-traspaso.md`) y agregar acá la
-> línea `@TRASPASO.md`.
+# Guía de streaming centrada en el contenido
 
 @cultura/CLAUDE-usuario.md
 
+@TRASPASO.md
+
 ## Qué es este proyecto
 
-<Qué es, para quién y qué se entrega.>
+Un servicio para Chile (y después Latinoamérica, Europa y EE. UU.) donde la
+persona dice qué sigue —equipos, ligas, franquicias— y le responde dónde ver
+cada cosa y cuál es la combinación de suscripciones más barata que lo cubre.
+A futuro, alertas y calendario, y después gestionar o agregar suscripciones.
+
+Parte de un análisis del mercado de streaming de nov. 2026, guardado en
+`docs/analisis-mercado-2026-11.md`. Presentación original:
+https://claude.ai/artifact/MGyCp36qQ6uzKYGXegWb9L. Plan de negocio (doc
+vivo): https://claude.ai/artifact/GqMBbXGJsVFSYSHkK4TyqX.
+
+Por ahora se entrega: el proyecto armado, el plan de negocio y la
+verificación de precios de Chile. Todavía no hay código.
 
 ## Reglas fijas propias
 
-<Las del proyecto. Cuando el cliente diga *"regla: …"*, se anota acá en la
-misma pasada, con la fecha y su frase. Si vale para todos los proyectos,
-también en `cultura/` o en el skill que corresponda.>
+- **Los precios y derechos llevan fuente y fecha.** Un precio sin página
+  oficial abierta se marca *(por confirmar)*; nunca se rellena de memoria.
+  (2026-11-28, al verificar precios: las fuentes no coincidían entre sí.)
 
 ## Dónde está cada cosa
 
-<Carpetas, hosting, dominio, integraciones.>
+- `docs/analisis-mercado-2026-11.md`: el análisis de partida.
+- `docs/precios-chile.md`: precios de Chile con fuente, fecha y estado.
+- Plan de negocio: doc vivo en Claude (link arriba), no en el repo.
+- Hosting, dominio e integraciones: todavía no hay.
+
+## Datos del negocio
+
+**Confirmados**: ninguno todavía.
+
+**Pendientes**: nombre del servicio; modelo de ingresos inicial (guía
+gratis con afiliación o plan pagado); si se aceptan anuncios de apuestas;
+precios oficiales de Chile; tabla de derechos deportivos 2026-27.
+
+## Historial de cambios
+
+- **2026-11-28**: se arma el proyecto desde `plantilla-skill` con su cultura
+  de trabajo. Pedido del cliente: *"Sí, usarla"* y entregar *"1, 3 y 4"*
+  (proyecto armado, plan de negocio, verificar precios de Chile).
 
 ## Skills
 
